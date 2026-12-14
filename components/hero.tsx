@@ -41,9 +41,9 @@ export default function Hero() {
           </h1>
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-zinc-300 sm:text-xl">
-            Reparação de clippers, trimmers e shavers, manutenção preventiva e
-            planos para equipamento profissional de barbearia em Portugal — com
-            diagnóstico técnico e acompanhamento direto.
+            Reparação de clippers, trimmers e shavers e manutenção preventiva
+            e corretiva em Portugal — com diagnóstico técnico e acompanhamento
+            direto.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
