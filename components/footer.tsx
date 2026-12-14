@@ -99,7 +99,6 @@ export default function Footer() {
                 ["Início", "#inicio"],
                 ["Serviços", "#servicos"],
                 ["Marcar Serviço", "/marcacao"],
-                ["Plano de Prevenção", "#plano"],
                 ["Trabalhos", "#trabalhos"],
                 ["FAQ", "#faq"],
               ].map(([label, href]) => (

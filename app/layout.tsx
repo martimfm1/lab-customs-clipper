@@ -178,22 +178,6 @@ const structuredData = {
               "Receção, intervenção e devolução de equipamento enviado para a oficina.",
           },
         },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: "Plano de Prevenção",
-            description: "Manutenção preventiva regular para até 3 máquinas.",
-          },
-          price: "20",
-          priceCurrency: "EUR",
-          priceSpecification: {
-            "@type": "UnitPriceSpecification",
-            price: "20",
-            priceCurrency: "EUR",
-            unitText: "mês",
-          },
-        },
       ],
     },
     {
