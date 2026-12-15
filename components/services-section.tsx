@@ -5,7 +5,6 @@ import {
   CheckCircle2,
   MessageCircle,
   Shield,
-  Star,
   Truck,
   Wrench,
 } from "lucide-react";
@@ -27,7 +26,6 @@ const services = [
     cta: "Marcar manutenção",
     message:
       "Olá! Preciso de manutenção preventiva para as minhas máquinas, pode ajudar-me?",
-    featured: false,
   },
   {
     icon: Wrench,
@@ -40,7 +38,6 @@ const services = [
     cta: "Pedir orçamento",
     message:
       "Olá! O meu equipamento tem uma avaria e gostaria de pedir um orçamento para manutenção corretiva. Podem ajudar-me?",
-    featured: false,
   },
   {
     icon: Truck,
@@ -59,26 +56,6 @@ const services = [
     cta: "Ver como enviar",
     message:
       "Olá! Quero enviar as minhas máquinas para manutenção. Como posso proceder com o envio?",
-    featured: false,
-  },
-  {
-    icon: Star,
-    title: "Plano de Prevenção",
-    subtitle: "Para profissionais que querem evitar paragens.",
-    description:
-      "Manutenção preventiva regular para até 3 máquinas com prioridade de atendimento.",
-    price: "20€",
-    priceLabel: "/mês • até 3 máquinas",
-    items: [
-      "Manutenção regular",
-      "Maior durabilidade",
-      "Desempenho consistente",
-      "Prioridade",
-    ],
-    cta: "Conhecer o plano",
-    message:
-      "Olá! Gostaria de conhecer o Plano de Prevenção. Podem explicar-me como funciona?",
-    featured: true,
   },
 ] as const;
 
@@ -106,7 +83,7 @@ export default function ServicesSection() {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+        <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           {services.map((service, i) => {
             const Icon = service.icon;
             return (
@@ -116,14 +93,8 @@ export default function ServicesSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-60px" }}
                 transition={{ duration: 0.45, delay: i * 0.06 }}
-                className={`relative flex flex-col rounded-2xl border p-6 ${service.featured ? "border-[#a855f7]/60 bg-[#a855f7]/[0.06] shadow-[0_0_45px_rgba(168,85,247,0.10)]" : "border-zinc-800 bg-zinc-900/45"}`}
+                className="relative flex flex-col rounded-2xl border border-zinc-800 bg-zinc-900/45 p-6"
               >
-                {service.featured && (
-                  <span className="absolute -top-3 left-5 inline-flex items-center gap-1.5 rounded-full bg-[#a855f7] px-3 py-1 text-[10px] font-black uppercase tracking-wider text-zinc-950">
-                    <Star className="h-3 w-3 fill-zinc-950" /> Recomendado
-                  </span>
-                )}
-
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-zinc-800 bg-zinc-950 text-[#a855f7]">
                     <Icon className="h-5 w-5" />
@@ -176,7 +147,7 @@ export default function ServicesSection() {
                     href={whatsapp(service.message)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`flex h-12 items-center justify-center gap-2 rounded-xl text-xs font-extrabold ${service.featured ? "bg-[#a855f7] text-zinc-950 hover:bg-[#c084fc]" : "border border-zinc-700 bg-zinc-800 text-zinc-100 hover:bg-zinc-700"} transition`}
+                    className="flex h-12 items-center justify-center gap-2 rounded-xl border border-zinc-700 bg-zinc-800 text-xs font-extrabold text-zinc-100 transition hover:bg-zinc-700"
                   >
                     <MessageCircle className="h-4 w-4" />
                     {service.cta}

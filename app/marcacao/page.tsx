@@ -29,11 +29,6 @@ const PRESET_SERVICES = [
     label: "Manutenção Corretiva",
     description: "Diagnóstico e reparação de avaria",
   },
-  {
-    id: "premium",
-    label: "Plano de Prevenção",
-    description: "Adesão ao plano premium de manutenção",
-  },
 ] as const;
 
 type ServiceMode = "preset" | "custom";
@@ -71,18 +66,6 @@ function buildMessage(
       p ? `\nProblemas / detalhes:\n${p}` : "",
       "",
       "Podem analisar e indicar-me como proceder?",
-    ]
-      .filter(Boolean)
-      .join("\n");
-  }
-
-  if (serviceId === "premium") {
-    return [
-      `Olá! O meu nome é *${n}* - ${zone}.`,
-      `Gostaria de aderir ao *${s}*.`,
-      p ? `\nProblema / necessidade:\n${p}` : "",
-      "",
-      "Podem indicar-me como proceder?",
     ]
       .filter(Boolean)
       .join("\n");
@@ -483,9 +466,7 @@ export default function BookingMessagePage() {
                         placeholder={
                           selectedId === "preventiva"
                             ? "Ex: Quero fazer a manutenção porque a máquina está com pouco desempenho..."
-                            : selectedId === "corretiva"
-                              ? "Ex: A máquina liga, mas perde força ao cortar e aquece bastante..."
-                              : "Ex: Quero perceber como funciona o plano e o que está incluído..."
+                            : "Ex: A máquina liga, mas perde força ao cortar e aquece bastante..."
                         }
                         value={problem}
                         onChange={(e) => setProblem(e.target.value)}
