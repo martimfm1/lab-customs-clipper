@@ -97,7 +97,7 @@ export default function Hero() {
           <div className="absolute h-72 w-72 rounded-full border border-zinc-800/80 sm:h-96 sm:w-96" />
           <div className="absolute h-52 w-52 rounded-full border border-[#a855f7]/15 sm:h-72 sm:w-72" />
           <Image
-            src="/favicon.ico"
+            src="/logo-no-bg.png"
             alt="Clipper profissional para corte de cabelo e barba"
             width={480}
             height={480}
